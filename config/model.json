@@ -1,9 +1,9 @@
 {
  "w_istatistik": 0.0,
- "kaynak": "backtest.py 2026-11-29 (1115 maç, eğitim/test yarıları)",
+ "kaynak": "backtest.py 2026-12-06 (1230 maç, eğitim/test yarıları)",
  "test_logloss": {
-  "saf_piyasa": 1.6154,
-  "karisim": 1.6154,
-  "saf_istatistik": 1.6604
+  "saf_piyasa": 1.6216,
+  "karisim": 1.6216,
+  "saf_istatistik": 1.6619
  }
 }
