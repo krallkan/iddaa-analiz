@@ -15,7 +15,7 @@ code{font-size:.8rem;white-space:normal}
 nav{display:flex;gap:12px;flex-wrap:wrap;font-size:.9rem;margin:.4rem 0 1rem;color:var(--muted)}
 .arsiv a{display:block;padding:10px 12px;margin:6px 0;background:var(--card);border:1px solid var(--line);border-radius:8px;text-decoration:none}
 </style></head><body><main><nav><a href='arsiv.html'>Geçmiş raporlar</a></nav><h1>iddaa Günlük Maç Analizi — 2026-12-22</h1>
-<p>Rapor zamanı: 2026-12-22T01:34:33+03:00 · Oranların çekildiği an: <strong>2026-12-22T01:34:33+03:00</strong> (oranlar değişir; oynamadan önce kontrol edin)</p>
+<p>Rapor zamanı: 2026-12-22T16:53:24+03:00 · Oranların çekildiği an: <strong>2026-12-22T16:53:24+03:00</strong> (oranlar değişir; oynamadan önce kontrol edin)</p>
 <blockquote>
 <p><strong>Model hakkında dürüst not.</strong> Tahminler piyasaya dayalıdır: iddaa'nın MS, Alt/Üst, KG, Çifte Şans ve handikap oranlarından marj temizlenip tüm pazarlara uyan tek bir gol beklentisi (λ) çifti çıkarılır; İY, İY/MS, toplam gol gibi diğer pazarlar bu λ'dan tutarlı biçimde türetilir. Geri testte (2026-12-13, 1381 maç) bağımsız istatistik modelinin en iyi ağırlığı w=0.0 çıktı (test log-loss: saf piyasa 1.646, saf istatistik 1.682); istatistik modeli bu yüzden ikinci görüş olarak güven skorunda kullanılır. 'Değer', iddaa'nın bir pazarını kendi diğer pazarlarıyla tutarsız fiyatlamasından doğar; ~%15 marj nedeniyle çoğu seçimin beklenen değeri negatiftir.</p>
 <p>Güven skoru formülü: <code>GÜVEN = 30·O + 30·U + 20·V + 20·İ − H | p=piyasaya dayalı olasılık | O=(p−0.40)/0.45 | U=1−|p_istatistik−p|/0.15 (şüpheli→0) | V=veri kalitesi | İ=1−(puan_sd−0.9)/0.6 | H=haber/rotasyon riski (≤15) | Özet şartı: yalnızca config/pazarlar.json'daki seçenekler (İY 1.5 Üst, 2.5/3.5/4.5 Üst), oran 1.25-5.00, model ≥%55</code></p>
@@ -46,12 +46,25 @@ nav{display:flex;gap:12px;flex-wrap:wrap;font-size:.9rem;margin:.4rem 0 1rem;col
 <td>Braga – A. de Viseu</td>
 <td>1</td>
 <td>Alt/Üst 2.5: Üst</td>
-<td>1.53</td>
-<td>55.6</td>
-<td>55.8</td>
+<td>1.44</td>
+<td>59.3</td>
+<td>59.3</td>
 <td>55.9</td>
 <td>-0.15</td>
-<td>65</td>
+<td>62</td>
+</tr>
+<tr>
+<td>18:30</td>
+<td>Türkiye Kupası</td>
+<td>Başakşehir – Bursaspor</td>
+<td>1</td>
+<td>Alt/Üst 2.5: Üst</td>
+<td>1.37</td>
+<td>60.3</td>
+<td>59.8</td>
+<td>64.9</td>
+<td>-0.17</td>
+<td>59</td>
 </tr>
 </tbody>
 </table></div>
@@ -101,11 +114,11 @@ nav{display:flex;gap:12px;flex-wrap:wrap;font-size:.9rem;margin:.4rem 0 1rem;col
 - A. de Viseu (B.Pinheiro, 4-2-3-1): E.Ferreira da Silva, T.Domingos, A.Correia, G.Costa, N.Michelis, S.Messeguem, L.Silva, J.G.De Souza Crispim, C.Kahraman, A.Zamora, A.Clovis
 - Son 72 saatte risk taşıyan haber başlığı bulunamadı.
 - Manuel λ düzeltmesi: yok (doğrulanmış, kilit oyuncu eksikliği bulunamadı).</p>
-<p><strong>Tahmin (piyasaya dayalı)</strong>: λ ev 2.12, λ dep 0.80 — λ = piyasa^1.00 · istatistik^0.00 (w kaynağı: backtest.py 2026-12-13 (1381 maç, eğitim/test yarıları))
-- Piyasa λ: 2.12 / 0.80, uyduruldu: AU_1.5, AU_2.5, AU_3.5, HMS_0:1, KG, MS (pazarlar arası RMSE 0.0066)
+<p><strong>Tahmin (piyasaya dayalı)</strong>: λ ev 2.19, λ dep 0.89 — λ = piyasa^1.00 · istatistik^0.00 (w kaynağı: backtest.py 2026-12-13 (1381 maç, eğitim/test yarıları))
+- Piyasa λ: 2.19 / 0.89, uyduruldu: AU_1.5, AU_2.5, AU_3.5, HMS_0:1, KG, MS (pazarlar arası RMSE 0.0061)
 <strong>İstatistik modeli (ikinci görüş)</strong>: λ ev 1.86, λ dep 1.06 (μ 0.143, ev avantajı 0.16, ligler arası +0.000, ρ -0.0509); veri kalitesi 1.0
 - Güç kaynağı: Braga: football-data P1 (zaman ağırlıklı, 20.1 ağırlıklı maç) | A. de Viseu: football-data P1 (zaman ağırlıklı, 10.5 ağırlıklı maç)
-- En olası 3 skor: 2-0 (%12.2), 1-0 (%11.1), 2-1 (%9.7)</p>
+- En olası 3 skor: 2-0 (%11.1), 2-1 (%9.8), 1-0 (%9.7)</p>
 <div class='tw'><table>
 <thead>
 <tr>
@@ -113,55 +126,159 @@ nav{display:flex;gap:12px;flex-wrap:wrap;font-size:.9rem;margin:.4rem 0 1rem;col
 <th>Tahmin</th>
 <th>Pazar fiyatı (marjsız)</th>
 <th>İstatistik</th>
-<th>Oran (01:34)</th>
+<th>Oran (16:53)</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>IY_AU_1.5 Üst</td>
-<td>%36.3</td>
-<td>%38.5</td>
+<td>%38.9</td>
+<td>%41.0</td>
 <td>%36.6</td>
-<td>2.22</td>
+<td>2.09</td>
 </tr>
 <tr>
 <td>AU_2.5 Üst</td>
-<td>%55.6</td>
-<td>%55.8</td>
+<td>%59.3</td>
+<td>%59.3</td>
 <td>%55.9</td>
-<td>1.53</td>
+<td>1.44</td>
 </tr>
 <tr>
 <td>AU_3.5 Üst</td>
-<td>%33.2</td>
-<td>%34.0</td>
+<td>%36.9</td>
+<td>%37.7</td>
 <td>%33.5</td>
-<td>2.50</td>
+<td>2.26</td>
 </tr>
 <tr>
 <td>AU_4.5 Üst</td>
-<td>%16.9</td>
+<td>%19.6</td>
 <td>veri yok</td>
 <td>%17.2</td>
 <td>kapalı/yok</td>
 </tr>
 </tbody>
 </table></div>
-<p><strong>Önerilen seçenek</strong>: Alt/Üst 2.5: <strong>Üst</strong> @1.53 — tahmin %55.6, pazar fiyatı %55.8, istatistik %55.9, değer -0.15, güven <strong>65</strong> (O 0.347, U 0.978, V 1.0, İ 0.267, H −0.0)
+<p><strong>Önerilen seçenek</strong>: Alt/Üst 2.5: <strong>Üst</strong> @1.44 — tahmin %59.3, pazar fiyatı %59.3, istatistik %55.9, değer -0.15, güven <strong>62</strong> (O 0.429, U 0.775, V 1.0, İ 0.267, H −0.0)
 <strong>En büyük risk</strong>: sonuçları dalgalı takım(lar)</p>
 <p><strong>Kaynaklar</strong>
-- Oranlar: https://www.iddaa.com/program/futbol/mac-detay/1/3392023/tum-oranlar (2026-12-22T01:34:33+03:00)
+- Oranlar: https://www.iddaa.com/program/futbol/mac-detay/1/3392023/tum-oranlar (2026-12-22T16:53:24+03:00)
 - İstatistik: https://statisticsv2.iddaa.com/statistics/soccer/*/3392023
 - Sezon verisi: https://www.football-data.co.uk/mmz4281/2627/P1.csv
 - Sezon verisi: https://www.football-data.co.uk/mmz4281/2627/P1.csv
-- Haber araması: https://news.google.com/rss/search?q=%22Braga%22%20%22A.%20de%20Viseu%22%20when%3A3d&amp;hl=tr&amp;gl=TR&amp;ceid=TR:tr (2026-12-22T01:33:54+03:00)
-- Haber araması: https://news.google.com/rss/search?q=Braga%20%28sakat%20OR%20cezal%C4%B1%20OR%20kadro%20OR%20%22muhtemel%2011%22%29%20when%3A3d&amp;hl=tr&amp;gl=TR&amp;ceid=TR:tr (2026-12-22T01:33:57+03:00)
-- Haber araması: https://news.google.com/rss/search?q=A.%20de%20Viseu%20%28sakat%20OR%20cezal%C4%B1%20OR%20kadro%20OR%20%22muhtemel%2011%22%29%20when%3A3d&amp;hl=tr&amp;gl=TR&amp;ceid=TR:tr (2026-12-22T01:33:58+03:00)
-- Haber araması: https://news.google.com/rss/search?q=Sp%20Braga%20Academico%20Viseu%20%28injury%20OR%20%22team%20news%22%20OR%20lineup%20OR%20suspended%29%20when%3A3d&amp;hl=en-GB&amp;gl=GB&amp;ceid=GB:en (2026-12-22T01:34:01+03:00)</p>
+- Haber araması: https://news.google.com/rss/search?q=%22Braga%22%20%22A.%20de%20Viseu%22%20when%3A3d&amp;hl=tr&amp;gl=TR&amp;ceid=TR:tr (2026-12-22T16:52:28+03:00)
+- Haber araması: https://news.google.com/rss/search?q=Braga%20%28sakat%20OR%20cezal%C4%B1%20OR%20kadro%20OR%20%22muhtemel%2011%22%29%20when%3A3d&amp;hl=tr&amp;gl=TR&amp;ceid=TR:tr (2026-12-22T16:52:30+03:00)
+- Haber araması: https://news.google.com/rss/search?q=A.%20de%20Viseu%20%28sakat%20OR%20cezal%C4%B1%20OR%20kadro%20OR%20%22muhtemel%2011%22%29%20when%3A3d&amp;hl=tr&amp;gl=TR&amp;ceid=TR:tr (2026-12-22T16:52:33+03:00)
+- Haber araması: https://news.google.com/rss/search?q=Sp%20Braga%20Academico%20Viseu%20%28injury%20OR%20%22team%20news%22%20OR%20lineup%20OR%20suspended%29%20when%3A3d&amp;hl=en-GB&amp;gl=GB&amp;ceid=GB:en (2026-12-22T16:52:36+03:00)</p>
+<h3>18:30 · Türkiye Kupası · Başakşehir – Bursaspor (kod 3452267, MBS 1)</h3>
+<p><strong>Form (son 10 maç, tüm turnuvalar — kaynak: iddaa istatistik)</strong></p>
+<div class='tw'><table>
+<thead>
+<tr>
+<th></th>
+<th>Son 10</th>
+<th>İç saha son 5</th>
+<th>Dış saha son 5</th>
+<th>Son 7 gün maç</th>
+<th>Puan sapması</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Başakşehir</td>
+<td>BMBGGGGMGB</td>
+<td>atılan 2.10 / yenilen 1.40</td>
+<td>2.5Ü %60.0</td>
+<td>KG %70.0</td>
+<td>gol yemeden %10.0</td>
+</tr>
+<tr>
+<td>Bursaspor</td>
+<td>GGGGBGBGGG</td>
+<td>atılan 2.80 / yenilen 0.70</td>
+<td>2.5Ü %40.0</td>
+<td>KG %50.0</td>
+<td>gol yemeden %50.0</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Başakşehir — Türkiye Süper Lig sezon verisi: iç saha 2.75/1.38 (8 maç), dış saha 1.14/1.86 (7 maç), xG 1.64 / xGA 1.71 (eşleşme Buyuksehyr, 9 maç tarih+skor ile doğrulandı)</li>
+<li>Bursaspor — sezon verisi/xG: veri yok (football-data'da tarih/skor ile doğrulanan takım yok (lig kapsam dışı olabilir))</li>
+<li>Puan durumu (Türkiye Kupası 26/27): Başakşehir veri yok; Bursaspor veri yok; puan farkı veri yok</li>
+<li>Sonraki maç (5 gün): Başakşehir: bültende yok | Bursaspor: bültende yok</li>
+</ul>
+<p><strong>Kafa kafaya</strong>: veri yok (kaynakta geçmiş karşılaşma yok)</p>
+<p><strong>Kart/korner (son 6 maç)</strong>: Başakşehir: maç başı kart 3.17, maç başı korner 11.00 | Bursaspor: maç başı kart 2.50, maç başı korner veri yok. Kart pazarı bültende yok.</p>
+<p><strong>Kadro ve haberler</strong>
+- Tahmini 11 (iddaa kadro servisi, resmi değil): Başakşehir (N.Şahin, 4-2-3-1): M.Şengezer, J.Opoku, S.Kharebashvili, O.Bulut, O.Kemen, U.Güneş, E.Visca, Ö.A.Şahiner, A.Olsen, E.Shomurodov, D.Selke
+- Bursaspor (M.Er, None): M.Kerem, Z.Yavru, E.Erson, T.B.Yayıkçı, B.Gök, I.Saranic, J.Elitim, L.Baker, Lincoln, A.Boutrah, K.Iheanacho
+- Son 72 saatte risk taşıyan haber başlığı bulunamadı.
+- Manuel λ düzeltmesi: yok (doğrulanmış, kilit oyuncu eksikliği bulunamadı).</p>
+<p><strong>Tahmin (piyasaya dayalı)</strong>: λ ev 1.97, λ dep 1.15 — λ = piyasa^1.00 · istatistik^0.00 (w kaynağı: backtest.py 2026-12-13 (1381 maç, eğitim/test yarıları))
+- Piyasa λ: 1.97 / 1.15, uyduruldu: AU_2.5, AU_3.5, CS, HMS_0:1, KG, MS (pazarlar arası RMSE 0.0088)
+<strong>İstatistik modeli (ikinci görüş)</strong>: λ ev 1.36, λ dep 1.98 (μ 0.187, ev avantajı 0.238, ligler arası +0.000, ρ -0.0509); veri kalitesi 0.72
+- Güç kaynağı: Başakşehir: football-data T1 (zaman ağırlıklı, 20.8 ağırlıklı maç) | Bursaspor: iddaa son 10 maç (rakip gücü düzeltilmemiş)
+- En olası 3 skor: 1-1 (%10.5), 2-1 (%9.9), 2-0 (%8.6)</p>
+<div class='tw'><table>
+<thead>
+<tr>
+<th>Pazar</th>
+<th>Tahmin</th>
+<th>Pazar fiyatı (marjsız)</th>
+<th>İstatistik</th>
+<th>Oran (16:53)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>IY_AU_1.5 Üst</td>
+<td>%39.7</td>
+<td>%41.6</td>
+<td>%43.0</td>
+<td>1.98</td>
+</tr>
+<tr>
+<td>AU_2.5 Üst</td>
+<td>%60.3</td>
+<td>%59.8</td>
+<td>%64.9</td>
+<td>1.37</td>
+</tr>
+<tr>
+<td>AU_3.5 Üst</td>
+<td>%37.9</td>
+<td>%39.4</td>
+<td>%42.8</td>
+<td>2.09</td>
+</tr>
+<tr>
+<td>AU_4.5 Üst</td>
+<td>%20.5</td>
+<td>veri yok</td>
+<td>%24.4</td>
+<td>kapalı/yok</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Önerilen seçenek</strong>: Alt/Üst 2.5: <strong>Üst</strong> @1.37 — tahmin %60.3, pazar fiyatı %59.8, istatistik %64.9, değer -0.17, güven <strong>59</strong> (O 0.451, U 0.697, V 0.72, İ 0.508, H −0.0)
+<strong>En büyük risk</strong>: kadro resmi değil (resmi 11 maçtan ~1 saat önce açıklanır)</p>
+<p><strong>Kaynaklar</strong>
+- Oranlar: https://www.iddaa.com/program/futbol/mac-detay/1/3452267/tum-oranlar (2026-12-22T16:53:24+03:00)
+- İstatistik: https://statisticsv2.iddaa.com/statistics/soccer/*/3452267
+- Sezon verisi: https://www.football-data.co.uk/mmz4281/2627/T1.csv
+- Haber araması: https://news.google.com/rss/search?q=%22Ba%C5%9Fak%C5%9Fehir%22%20%22Bursaspor%22%20when%3A3d&amp;hl=tr&amp;gl=TR&amp;ceid=TR:tr (2026-12-22T16:52:57+03:00)
+- Haber araması: https://news.google.com/rss/search?q=Ba%C5%9Fak%C5%9Fehir%20%28sakat%20OR%20cezal%C4%B1%20OR%20kadro%20OR%20%22muhtemel%2011%22%29%20when%3A3d&amp;hl=tr&amp;gl=TR&amp;ceid=TR:tr (2026-12-22T16:52:59+03:00)
+- Haber araması: https://news.google.com/rss/search?q=Bursaspor%20%28sakat%20OR%20cezal%C4%B1%20OR%20kadro%20OR%20%22muhtemel%2011%22%29%20when%3A3d&amp;hl=tr&amp;gl=TR&amp;ceid=TR:tr (2026-12-22T16:53:01+03:00)
+- Haber araması: https://news.google.com/rss/search?q=Buyuksehyr%20Bursaspor%20%28injury%20OR%20%22team%20news%22%20OR%20lineup%20OR%20suspended%29%20when%3A3d&amp;hl=en-GB&amp;gl=GB&amp;ceid=GB:en (2026-12-22T16:53:03+03:00)</p>
 <h2>C) Kupon önerileri</h2>
 <p>Kombine olasılık, maçların birbirinden bağımsız olduğu varsayımıyla çarpılarak hesaplanır.</p>
-<p><strong>Düşük risk — tekli</strong> — toplam oran 1.53, kombine model olasılığı: %56 ≈ %56 (piyasa: %56), beklenen değer -0.15 (birim başına), en yüksek MBS 1
-- Braga - A. de Viseu: Alt/Üst 2.5: Üst @1.53 (model %56, MBS 1)</p>
+<p><strong>Düşük risk — tekli</strong> — toplam oran 1.44, kombine model olasılığı: %59 ≈ %59 (piyasa: %59), beklenen değer -0.15 (birim başına), en yüksek MBS 1
+- Braga - A. de Viseu: Alt/Üst 2.5: Üst @1.44 (model %59, MBS 1)</p>
+<p><strong>Düşük risk — ikili</strong> — toplam oran 1.97, kombine model olasılığı: %59 × %60 ≈ %36 (piyasa: %35), beklenen değer -0.29 (birim başına), en yüksek MBS 1
+- Braga - A. de Viseu: Alt/Üst 2.5: Üst @1.44 (model %59, MBS 1)
+- Başakşehir - Bursaspor: Alt/Üst 2.5: Üst @1.37 (model %60, MBS 1)</p>
 <p>Not: iddaa marjı (~%15) nedeniyle bu seçimlerin beklenen değeri negatiftir; kupon büyüdükçe kayıp beklentisi artar.</p>
 <h2>D) Elenen maçlar</h2>
 <div class='tw'><table>
@@ -175,202 +292,10 @@ nav{display:flex;gap:12px;flex-wrap:wrap;font-size:.9rem;margin:.4rem 0 1rem;col
 </thead>
 <tbody>
 <tr>
-<td>04:00</td>
-<td>Arnett Gardens FC - Racing United FC</td>
-<td>Jamaika Premier Lig</td>
-<td>öncelik listesi dışındaki lig</td>
-</tr>
-<tr>
-<td>11:30</td>
-<td>Malut United - PSS Sleman</td>
-<td>Endonezya 1. Lig</td>
-<td>öncelik listesi dışındaki lig</td>
-</tr>
-<tr>
-<td>11:30</td>
-<td>Dewa United - Bali United FC</td>
-<td>Endonezya 1. Lig</td>
-<td>öncelik listesi dışındaki lig</td>
-</tr>
-<tr>
-<td>11:30</td>
-<td>Psim Yogyakarta - Garuda Yaksa</td>
-<td>Endonezya 1. Lig</td>
-<td>öncelik listesi dışındaki lig</td>
-</tr>
-<tr>
-<td>13:00</td>
-<td>Hoang Anh - Hong Linh</td>
-<td>Vietnam V-Ligi</td>
-<td>öncelik listesi dışındaki lig</td>
-</tr>
-<tr>
-<td>13:30</td>
-<td>Saipa - FC Fard</td>
-<td>İran Azadegan Ligi</td>
-<td>öncelik listesi dışındaki lig</td>
-</tr>
-<tr>
-<td>13:30</td>
-<td>Sanat Mes Kerman FC - Pars Jonoubi</td>
-<td>İran Azadegan Ligi</td>
-<td>öncelik listesi dışındaki lig</td>
-</tr>
-<tr>
-<td>14:00</td>
-<td>Portimonense U23 - Leixoes U23</td>
-<td>Portekiz U23 Liga Next Gen</td>
-<td>lig türü dışarıda (genc_takim)</td>
-</tr>
-<tr>
-<td>14:00</td>
-<td>Farense U23 - FC Penafiel U23</td>
-<td>Portekiz U23 Liga Next Gen</td>
-<td>lig türü dışarıda (genc_takim)</td>
-</tr>
-<tr>
-<td>14:00</td>
-<td>Braga U23 - Estrela Amadora U23</td>
-<td>Portekiz U23 Liga Next Gen</td>
-<td>lig türü dışarıda (genc_takim)</td>
-</tr>
-<tr>
-<td>14:00</td>
-<td>Rayong FC - Sisaket United FC</td>
-<td>Tayland 1.Lig</td>
-<td>öncelik listesi dışındaki lig</td>
-</tr>
-<tr>
-<td>14:00</td>
-<td>Phu Dong FC - CLB Viettel</td>
-<td>Vietnam V-Ligi</td>
-<td>öncelik listesi dışındaki lig</td>
-</tr>
-<tr>
-<td>14:30</td>
-<td>Bengaluru FC - Punjab FC</td>
-<td>Hindistan Süper Ligi</td>
-<td>öncelik listesi dışındaki lig</td>
-</tr>
-<tr>
-<td>15:00</td>
-<td>Persebaya - Persik Kediri</td>
-<td>Endonezya 1. Lig</td>
-<td>öncelik listesi dışındaki lig</td>
-</tr>
-<tr>
-<td>15:00</td>
-<td>Bangkok United - Chiangrai Ut</td>
-<td>Tayland 1.Lig</td>
-<td>öncelik listesi dışındaki lig</td>
-</tr>
-<tr>
-<td>15:15</td>
-<td>Al-Zlfe - AL Akhdood</td>
-<td>Suudi Arabistan 1. Lig</td>
-<td>öncelik listesi dışındaki lig</td>
-</tr>
-<tr>
-<td>15:15</td>
-<td>AL Raed FC - AL Jandal</td>
-<td>Suudi Arabistan 1. Lig</td>
-<td>öncelik listesi dışındaki lig</td>
-</tr>
-<tr>
-<td>15:45</td>
-<td>Samail SC - Oman FC</td>
-<td>Umman Ligi</td>
-<td>sınırlı pazar (8 &lt; 10)</td>
-</tr>
-<tr>
-<td>16:00</td>
-<td>Esperance Tunis - ES Zarzis</td>
-<td>Tunus 1. Lig</td>
-<td>öncelik listesi dışındaki lig</td>
-</tr>
-<tr>
-<td>16:00</td>
-<td>Stade Gabesien - JS Kairouanaise</td>
-<td>Tunus 2. Lig Grup B</td>
-<td>sınırlı pazar (1 &lt; 10)</td>
-</tr>
-<tr>
-<td>16:00</td>
-<td>CS Redeyef - AS Ariana</td>
-<td>Tunus 2. Lig Grup B</td>
-<td>sınırlı pazar (1 &lt; 10)</td>
-</tr>
-<tr>
-<td>16:00</td>
-<td>Union Ksour Essef - EGS Gafsa</td>
-<td>Tunus 2. Lig Grup B</td>
-<td>sınırlı pazar (1 &lt; 10)</td>
-</tr>
-<tr>
-<td>16:00</td>
-<td>Kalaa Sport - Olympique Du Kef</td>
-<td>Tunus 2. Lig Grup B</td>
-<td>sınırlı pazar (1 &lt; 10)</td>
-</tr>
-<tr>
-<td>16:00</td>
-<td>CS Korba - AS Kasserine</td>
-<td>Tunus 2. Lig Grup B</td>
-<td>sınırlı pazar (1 &lt; 10)</td>
-</tr>
-<tr>
-<td>16:00</td>
-<td>Uganda Police FC - URA FC</td>
-<td>Uganda Premier Ligi</td>
-<td>öncelik listesi dışındaki lig</td>
-</tr>
-<tr>
-<td>16:00</td>
-<td>Mbarara FC - Bul FC</td>
-<td>Uganda Premier Ligi</td>
-<td>öncelik listesi dışındaki lig</td>
-</tr>
-<tr>
-<td>16:00</td>
-<td>Maroons FC - Express FC</td>
-<td>Uganda Premier Ligi</td>
-<td>öncelik listesi dışındaki lig</td>
-</tr>
-<tr>
-<td>16:00</td>
-<td>Sheffield Wednesday U21 - Peterborough United U21</td>
-<td>İngiltere Amatör Profesyonel Gelişim Ligi</td>
-<td>lig türü dışarıda (genc_takim)</td>
-</tr>
-<tr>
-<td>16:00</td>
-<td>Hull City U21 - Huddersfield Town U21</td>
-<td>İngiltere Amatör Profesyonel Gelişim Ligi</td>
-<td>lig türü dışarıda (genc_takim)</td>
-</tr>
-<tr>
-<td>16:00</td>
-<td>Bolton Wanderers U21 - Wigan Athletic U21</td>
-<td>İngiltere Amatör Profesyonel Gelişim Ligi</td>
-<td>lig türü dışarıda (genc_takim)</td>
-</tr>
-<tr>
-<td>16:10</td>
-<td>Dhofar Scsc - Bahla Club</td>
-<td>Umman Ligi</td>
-<td>sınırlı pazar (8 &lt; 10)</td>
-</tr>
-<tr>
 <td>17:00</td>
 <td>FC Goa - ATK Mohun Bagan</td>
 <td>Hindistan Süper Ligi</td>
-<td>öncelik listesi dışındaki lig</td>
-</tr>
-<tr>
-<td>17:00</td>
-<td>Santa Clara U23 - Rio Ave U23</td>
-<td>Portekiz U23 Liga Next Gen</td>
-<td>lig türü dışarıda (genc_takim)</td>
+<td>başlamasına 8 dk var; analiz yetişmez (min 30)</td>
 </tr>
 <tr>
 <td>18:00</td>
@@ -392,38 +317,44 @@ nav{display:flex;gap:12px;flex-wrap:wrap;font-size:.9rem;margin:.4rem 0 1rem;col
 </tr>
 <tr>
 <td>18:00</td>
+<td>Estoril Praia U23 - Vizela U23</td>
+<td>Portekiz U23 Next Gen Ligi</td>
+<td>lig türü dışarıda (genc_takim)</td>
+</tr>
+<tr>
+<td>18:00</td>
 <td>Moreirense FC U23 - UD Leiria U23</td>
-<td>Portekiz U23 Liga Next Gen</td>
+<td>Portekiz U23 Next Gen Ligi</td>
+<td>lig türü dışarıda (genc_takim)</td>
+</tr>
+<tr>
+<td>18:00</td>
+<td>Santa Clara U23 - Rio Ave U23</td>
+<td>Portekiz U23 Next Gen Ligi</td>
 <td>lig türü dışarıda (genc_takim)</td>
 </tr>
 <tr>
 <td>18:00</td>
 <td>Gil Vicente U23 - Benfica U23</td>
-<td>Portekiz U23 Liga Next Gen</td>
-<td>lig türü dışarıda (genc_takim)</td>
-</tr>
-<tr>
-<td>18:00</td>
-<td>Estoril Praia U23 - Vizela U23</td>
-<td>Portekiz U23 Liga Next Gen</td>
+<td>Portekiz U23 Next Gen Ligi</td>
 <td>lig türü dışarıda (genc_takim)</td>
 </tr>
 <tr>
 <td>18:00</td>
 <td>FC Famalicao U23 - Academico Viseu U23</td>
-<td>Portekiz U23 Liga Next Gen</td>
+<td>Portekiz U23 Next Gen Ligi</td>
 <td>lig türü dışarıda (genc_takim)</td>
 </tr>
 <tr>
 <td>18:00</td>
 <td>Torreense U23 - CS Maritimo U23</td>
-<td>Portekiz U23 Liga Next Gen</td>
+<td>Portekiz U23 Next Gen Ligi</td>
 <td>lig türü dışarıda (genc_takim)</td>
 </tr>
 <tr>
 <td>18:00</td>
 <td>FC Felgueiras 1932 U23 - Sporting U23</td>
-<td>Portekiz U23 Liga Next Gen</td>
+<td>Portekiz U23 Next Gen Ligi</td>
 <td>lig türü dışarıda (genc_takim)</td>
 </tr>
 <tr>
@@ -437,6 +368,12 @@ nav{display:flex;gap:12px;flex-wrap:wrap;font-size:.9rem;margin:.4rem 0 1rem;col
 <td>AL Musannah SC - Al Seeb</td>
 <td>Umman Ligi</td>
 <td>sınırlı pazar (8 &lt; 10)</td>
+</tr>
+<tr>
+<td>20:30</td>
+<td>Fenerbahçe - Erzincan FY</td>
+<td>Türkiye Kupası</td>
+<td>sınırlı pazar (9 &lt; 10)</td>
 </tr>
 <tr>
 <td>21:00</td>
@@ -482,13 +419,13 @@ nav{display:flex;gap:12px;flex-wrap:wrap;font-size:.9rem;margin:.4rem 0 1rem;col
 </tr>
 <tr>
 <td>22:00</td>
-<td>Wycombe - Arsenal FC U21</td>
+<td>Luton Town - Crystal Palace U21</td>
 <td>İngiltere Futbol Lig Kupası, Eleme Turu</td>
 <td>kadın/genç/B takımı</td>
 </tr>
 <tr>
 <td>22:00</td>
-<td>Luton Town - Crystal Palace U21</td>
+<td>Wycombe - Arsenal FC U21</td>
 <td>İngiltere Futbol Lig Kupası, Eleme Turu</td>
 <td>kadın/genç/B takımı</td>
 </tr>
@@ -523,10 +460,16 @@ nav{display:flex;gap:12px;flex-wrap:wrap;font-size:.9rem;margin:.4rem 0 1rem;col
 <td>analiz edildi, seçilmedi: özet kurallarına uyan seçenek yok (olasılık &lt;%55 veya oran aralık dışı)</td>
 </tr>
 <tr>
+<td>18:00</td>
+<td>Adana 01 FK – Amed Sportif Faaliyetler</td>
+<td>Türkiye Kupası</td>
+<td>analiz edildi, seçilmedi: özet kurallarına uyan seçenek yok (olasılık &lt;%55 veya oran aralık dışı)</td>
+</tr>
+<tr>
 <td>22:45</td>
 <td>Mansfield – Leyton Orient</td>
 <td>İngiltere 1. Lig</td>
-<td>analiz edildi, seçilmedi: en iyi uygun seçenek güveni 43 &lt; 55 (Alt/Üst 2.5: Üst @1.43)</td>
+<td>analiz edildi, seçilmedi: en iyi uygun seçenek güveni 45 &lt; 55 (Alt/Üst 2.5: Üst @1.41)</td>
 </tr>
 </tbody>
 </table></div>
